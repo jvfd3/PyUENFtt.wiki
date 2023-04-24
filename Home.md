@@ -36,8 +36,16 @@
   2. Checking who joined which class
 - Classes - **1/3**
   1. Hard coded
-  2. Extracted from "ementa"
+  2. Extracted from "syllabus"
   3. Imported from "Academico"
+
+#### System functionalities
+
+- [ ] Auto Build
+  - [ ] Error checking
+- [ ] Auto restart
+- [ ] Classtime modification
+- [ ] Time conflicts counter
 
 ### TCC
 
@@ -74,5 +82,5 @@
   2. Checking who joined which class
 - Classes - 1/3
   1. Hard coded
-  2. Extracted from "ementa"
+  2. Extracted from "syllabus"
   3. Imported from "Academico"
