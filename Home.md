@@ -10,21 +10,21 @@
 - Classrooms - **1/4** - Doesn't matter
   1. Doesn't matter
   2. Hardcoded
-  3. Soft input (user manually adds)
+  3. Soft input (manual user input)
   4. Imported from somewhere
 - Professors existance - **1/4** - Doesn't matter
   1. Doesn't matter
   2. Hardcoded
-  3. Soft input (user manually adds)
+  3. Soft input (manual user input)
   4. Imported from somewhere
 - Professors classtime preference - **1/4** - Doesn't matter
   1. Doesn't matter
   2. Hardcoded
-  3. Soft input (user manually adds)
-- Professors class teaching - **2/4** - Doesn't matter
+  3. Soft input (manual user input)
+- Professors class teaching - **1/4** - Doesn't matter
   1. Doesn't matter
   2. Hardcoded
-  3. Soft input (user manually adds)
+  3. Soft input (manual user input)
   4. Imported from somewhere
 - Students existance - 2/4 - Hard Coded
   1. Doesn't matter
